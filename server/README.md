@@ -171,7 +171,7 @@ app.post('/feedbacks', (req, res)=>{
 ```ts
   await transport.sendMail({
     from: 'Equipe Feedget <oi@feedget.com>',
-    to: 'Maxwell Alves <maxwellalves@gmail.com>',
+    to: 'Maxwell Alves <usuario@example.com>',
     subject: 'novo feedback',
 
     //o html é o corpo do email
